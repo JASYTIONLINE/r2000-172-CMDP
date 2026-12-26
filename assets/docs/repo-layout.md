@@ -27,7 +27,7 @@ flowchart LR
 | [`source/`](source/) | **Authoring**. Markdown for memos/SOPs, jukebox/tools, etc. |
 | [`memos/`](memos/), [`sops/`](sops/) | **Published** HTML for memorandums and SOPs (root-level URLs `/memos/...`, `/sops/...`). |
 | [`assets/`](assets/) | PDFs, images, Word templates (`assets/word/...`), data files. |
-| [`index.html`](index.html), [`css/`](css/), [`static/`](static/) | Site shell, styles, shared JS. |
+| [`index.html`](x/index.html), [`css/`](css/), [`static/`](static/) | Site shell, styles, shared JS. |
 | [`content/HTML/esr-class/`](../../content/HTML/esr-class/) | **Published** ESR slide HTML (served under **`/content/esr-class/`** on Pages). |
 | [`scripts/`](../../scripts/) | Python tooling (**`scripts/site`**, **`scripts/word`**, **`scripts/sops`**). |
 

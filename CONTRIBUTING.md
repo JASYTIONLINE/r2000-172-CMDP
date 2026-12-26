@@ -1,10 +1,10 @@
 # Contributing to the CMDP site
 
-Read [`assets/docs/REPO_LAYOUT.md`](assets/docs/REPO_LAYOUT.md) first for how **`source/`** (authoring) differs from **`memos/`** and **`sops/`** (published HTML).
+Read [`assets/docs/REPO_LAYOUT.md`](assets/docs/repo-layout.md) first for how **`source/`** (authoring) differs from **`memos/`** and **`sops/`** (published HTML).
 
 ## Main site (`index.html`)
 
-The home page is **hand-maintained** in the repo root as [`index.html`](index.html). To drive it from Markdown instead, add [`source/cmdp-index.md`](source/cmdp-index.md); `python -m scripts.site.build_html_site` will then regenerate `index.html` from that file. The file [`source/index.md`](source/index.md) is only a **readme** for the `source/` tree, not the public index.
+The home page is **hand-maintained** in the repo root as [`index.html`](r2000-172-cmdp/index.html). To drive it from Markdown instead, add [`source/cmdp-index.md`](source/cmdp-index.md); `python -m scripts.site.build_html_site` will then regenerate `index.html` from that file. The file [`source/index.md`](source/index.md) is only a **readme** for the `source/` tree, not the public index.
 
 ## Memos (Markdown → HTML)
 
